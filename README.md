@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently refining advanced multi-tenant enterprise architectures
 - 💼 Lead Developer at **Ceybase IT (Pvt) Ltd**
-- 💬 Ask me about **.NET 8.0, C#, WPF (MVVM), and SQL Server Optimization**
+- 💬 Ask me about **.NET, C#, WPF (MVVM), and SQL Server Optimization**
 - 📫 How to reach me: **heshanpranith244@gmail.com**
 
 ---
